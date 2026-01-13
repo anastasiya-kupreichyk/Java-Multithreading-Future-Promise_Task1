@@ -1,0 +1,27 @@
+.root {
+    -fx-background-color: #0a0f1e;
+    -fx-font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.card {
+    -fx-background-color: #111827;
+    -fx-background-radius: 16;
+    -fx-padding: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 20, 0, 0, 0);
+}
+
+.button {
+    -fx-background-radius: 12;
+    -fx-font-weight: bold;
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+}
+
+.button:hover {
+    -fx-background-color: #3b82f6;
+}
+
+.text-area {
+    -fx-control-inner-background: #020617;
+    -fx-text-fill: #e5e7eb;
+}
